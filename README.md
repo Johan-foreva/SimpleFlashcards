@@ -7,8 +7,8 @@ SimpleFlashcards — плагин для интервального повтор
 Никаких специальных редакторов, сложных форматов импорта, идентификаторов карточек и отдельных баз данных. Колода — это обычный Markdown-текст, который можно создавать и редактировать вручную.
 
 <p align="center">
-  <img src="Screenshots/Joplin_rI6DrunLX4.png" width="250">
-  <img src="Screenshots/Joplin_LvyebIsqFe.png" width="250">
+  <img src="Screenshots/Joplin_rI6DrunLX4.png" width="40%">
+  <img src="Screenshots/Joplin_LvyebIsqFe.png" width="40%">
 </p>
 
 ## Идея
