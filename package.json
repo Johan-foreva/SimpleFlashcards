@@ -1,0 +1,27 @@
+{
+  "name": "joplin-plugin-simple-flashcards",
+  "version": "0.1.0",
+  "description": "Simple vocabulary flashcards with spaced repetition for Joplin.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch",
+    "dist": "webpack --mode production && node scripts/pack.js"
+  },
+  "keywords": [
+    "joplin-plugin",
+    "joplin",
+    "flashcards",
+    "spaced-repetition"
+  ],
+  "author": "Johan foreva",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.7.2",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1",
+    "archiver": "^7.0.1"
+  }
+}
