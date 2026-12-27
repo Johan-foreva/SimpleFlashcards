@@ -9,5 +9,5 @@
     "outDir": "dist",
     "sourceMap": false
   },
-  "include": ["src/**/*.ts"]
+  "include": ["global.d.ts", "src/**/*.ts"]
 }
